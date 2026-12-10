@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "dsemu",
+  "system": "ds",
+  "system_name": "Nintendo DS",
+  "about": "A Nintendo DS emulator in Rust.",
+  "source": "emuforge/dsemu",
+  "docs": "/dsemu/",
+  "media": "/dsemu-compatibility/"
+}
